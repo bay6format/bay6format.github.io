@@ -1,0 +1,884 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大象tv网站官网_大象TV官网入口与节目_大象TV客户端下载</title>
+<meta name="description" content="大象TV网站官网提供大象TV官方入口、热门节目内容介绍、客户端下载指引与使用帮助，聚合视听资讯与在线观看体验。">
+<meta name="keywords" content="大象tv网站官网,大象TV官网,大象TV客户端,大象TV节目">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="大象tv网站官网_大象TV官网入口与节目_大象TV客户端下载">
+<meta property="og:description" content="大象TV网站官网提供官方入口、节目介绍、客户端下载与使用帮助，聚合优质视听资讯。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.daxiangtv.example/">
+<style>
+  :root{
+    --brand:#0e6b5c;
+    --brand-dark:#0a4f44;
+    --brand-light:#e6f2ef;
+    --accent:#e0863a;
+    --accent-light:#fdf0e4;
+    --ink:#17242a;
+    --muted:#4d6168;
+    --line:#d5e0de;
+    --bg:#f5f9f8;
+    --white:#ffffff;
+    --radius:14px;
+    --shadow:0 10px 30px rgba(14,107,92,.10);
+    --max:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",Segoe UI,Roboto,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-dark);text-decoration:none}
+  a:hover{text-decoration:underline}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+  h2{font-size:clamp(1.35rem,2.4vw,1.9rem);color:var(--brand-dark)}
+  h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+  p{margin:0 0 1em;color:var(--muted)}
+  .wrap{width:min(var(--max),92vw);margin:0 auto}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+  .skip:focus{left:1rem;top:1rem;border-radius:8px}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand-dark);letter-spacing:.5px}
+  .logo-mark{
+    width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand),#1aa08a);
+    color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  }
+  .logo small{display:block;font-size:.62rem;color:var(--muted);font-weight:500;letter-spacing:2px}
+  nav.main{margin-left:auto}
+  nav.main ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+  nav.main a{
+    display:block;padding:.45rem .7rem;border-radius:9px;color:var(--ink);font-size:.92rem;
+    transition:background .2s,color .2s;
+  }
+  nav.main a:hover,nav.main a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+  nav.main a.active{background:var(--brand);color:#fff}
+  .burger{
+    display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--line);
+    background:#fff;border-radius:10px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;padding:0;
+  }
+  .burger span{display:block;width:20px;height:2px;background:var(--brand-dark);transition:transform .25s,opacity .25s}
+  .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+  .burger:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+  /* hero */
+  .hero{
+    background:
+      radial-gradient(1100px 460px at 82% 12%,rgba(224,134,58,.22),transparent 62%),
+      linear-gradient(160deg,#0b5a4d 0%,#0e6b5c 46%,#137a68 100%);
+    color:#eaf6f3;padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.6rem,6vw,4.2rem);
+    position:relative;overflow:hidden;
+  }
+  .hero:before,.hero:after{
+    content:"";position:absolute;border-radius:50%;pointer-events:none;
+  }
+  .hero:before{width:420px;height:420px;background:rgba(255,255,255,.06);top:-160px;left:-120px}
+  .hero:after{width:300px;height:300px;background:rgba(224,134,58,.16);bottom:-130px;right:-80px}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative}
+  .hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);color:#fff;margin-bottom:.5em;letter-spacing:.5px}
+  .hero h1 em{color:#ffcf9e;font-style:normal}
+  .hero .lead{color:#cfe8e2;font-size:clamp(1rem,1.5vw,1.1rem);max-width:34em}
+  .hero-badges{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.5rem;padding:0;list-style:none}
+  .hero-badges li{
+    background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.22);
+    padding:.32rem .8rem;border-radius:999px;font-size:.82rem;color:#eaf6f3;
+  }
+  .cta-row{display:flex;flex-wrap:wrap;gap:.7rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;border-radius:11px;padding:.72rem 1.25rem;
+    font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;
+    transition:transform .18s,box-shadow .18s,background .2s,color .2s;text-decoration:none;
+  }
+  .btn-primary{background:var(--accent);color:#22160a;box-shadow:0 8px 20px rgba(224,134,58,.34)}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(224,134,58,.42);text-decoration:none}
+  .btn-ghost{background:transparent;color:#eaf6f3;border-color:rgba(255,255,255,.45)}
+  .btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+  .btn:focus-visible{outline:3px solid #ffcf9e;outline-offset:2px}
+
+  .hero-card{
+    background:rgba(255,255,255,.97);border-radius:20px;padding:1.1rem;box-shadow:var(--shadow);
+    border:1px solid rgba(255,255,255,.6);
+  }
+  .hero-card img{border-radius:13px;aspect-ratio:16/10;object-fit:cover;width:100%}
+  .hero-card .cap{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:.75rem .3rem .25rem}
+  .hero-card .cap strong{color:var(--ink);font-size:.98rem}
+  .live-dot{display:inline-flex;align-items:center;gap:.35rem;font-size:.78rem;color:#b4471a;background:var(--accent-light);padding:.2rem .6rem;border-radius:999px;font-weight:700}
+  .live-dot i{width:7px;height:7px;border-radius:50%;background:#d1490f;animation:pulse 1.6s infinite}
+  @keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.75)}}
+
+  /* ticker */
+  .ticker{background:var(--brand-dark);color:#d7efe9;font-size:.88rem}
+  .ticker-inner{display:flex;gap:1rem;align-items:center;padding:.55rem 0;overflow:hidden}
+  .ticker b{background:var(--accent);color:#22160a;padding:.12rem .6rem;border-radius:6px;font-size:.78rem;flex:0 0 auto}
+  .ticker span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+  /* sections */
+  section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+  .sec-head{max-width:46em;margin-bottom:1.8rem}
+  .sec-head .eyebrow{
+    display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;
+    color:var(--brand);background:var(--brand-light);padding:.28rem .75rem;border-radius:999px;margin-bottom:.7rem;
+  }
+
+  /* feature cards */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+  .card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+    transition:transform .22s,box-shadow .22s,border-color .22s;position:relative;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfdad4}
+  .card h3{margin-bottom:.4rem}
+  .card p{font-size:.93rem;margin-bottom:0}
+  .card .ico{
+    width:44px;height:44px;border-radius:12px;display:grid;place-items:center;margin-bottom:.9rem;
+    background:var(--brand-light);color:var(--brand-dark);font-weight:800;
+  }
+
+  /* programs filter */
+  .toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+  .chips{display:flex;flex-wrap:wrap;gap:.45rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+    padding:.4rem .95rem;font-size:.86rem;cursor:pointer;transition:all .2s;font-family:inherit;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+  .chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  .search-box{margin-left:auto;position:relative}
+  .search-box input{
+    width:min(260px,60vw);padding:.55rem .9rem .55rem 2.1rem;border-radius:11px;
+    border:1px solid var(--line);font-size:.9rem;font-family:inherit;background:#fff;color:var(--ink);
+  }
+  .search-box input:focus{outline:2px solid var(--brand);border-color:var(--brand)}
+  .search-box:before{content:"⌕";position:absolute;left:.7rem;top:50%;transform:translateY(-50%);color:var(--muted);font-size:1.05rem}
+  .prog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+  .prog{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+  }
+  .prog:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+  .prog img{aspect-ratio:16/10;object-fit:cover;width:100%}
+  .prog-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+  .prog-body h3{font-size:1.03rem;margin:0}
+  .prog-tag{font-size:.74rem;font-weight:800;color:var(--brand);background:var(--brand-light);border-radius:6px;padding:.16rem .5rem;align-self:flex-start}
+  .prog-body p{font-size:.88rem;margin:0}
+  .prog-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--muted)}
+  .like-btn{
+    display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+    border-radius:999px;padding:.28rem .75rem;font-size:.82rem;cursor:pointer;color:var(--muted);
+    font-family:inherit;transition:all .2s;
+  }
+  .like-btn:hover{border-color:var(--accent);color:#a3521a}
+  .like-btn.on{background:var(--accent-light);border-color:var(--accent);color:#a3521a;font-weight:700}
+  .like-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  .empty-note{display:none;padding:1.4rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+  /* stats */
+  .stats{
+    background:linear-gradient(135deg,#0c5d50,#107a68);color:#eaf6f3;border-radius:20px;
+    padding:clamp(1.6rem,4vw,2.6rem);display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center;
+  }
+  .stats div strong{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:#ffcf9e;line-height:1.2}
+  .stats div span{font-size:.85rem;color:#c9e5df}
+
+  /* feature split */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,2.8rem);align-items:center}
+  .split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+  .split img{width:100%;aspect-ratio:4/3;object-fit:cover}
+  .split figcaption{font-size:.82rem;color:var(--muted);padding:.65rem .9rem;border-top:1px solid var(--line)}
+  .checklist{list-style:none;padding:0;margin:1rem 0 0}
+  .checklist li{position:relative;padding-left:1.75rem;margin-bottom:.7rem;color:var(--muted);font-size:.94rem}
+  .checklist li:before{
+    content:"✓";position:absolute;left:0;top:0;width:1.25rem;height:1.25rem;border-radius:50%;
+    background:var(--brand-light);color:var(--brand-dark);display:grid;place-items:center;font-size:.75rem;font-weight:800;
+  }
+
+  /* download */
+  .dl{
+    background:#fff;border:1px solid var(--line);border-radius:20px;padding:clamp(1.4rem,3.5vw,2.4rem);
+    display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,3vw,2.4rem);align-items:center;
+  }
+  .dl ul{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.65rem}
+  .dl li{display:flex;gap:.6rem;align-items:flex-start;font-size:.92rem;color:var(--muted)}
+  .dl li b{color:var(--brand-dark);flex:0 0 auto}
+  .dl-actions{display:flex;flex-direction:column;gap:.7rem}
+  .copy-btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.4rem;border:1px solid var(--brand);
+    background:var(--brand-light);color:var(--brand-dark);border-radius:11px;padding:.7rem 1rem;
+    font-weight:700;font-size:.92rem;cursor:pointer;font-family:inherit;transition:all .2s;
+  }
+  .copy-btn:hover{background:var(--brand);color:#fff}
+  .copy-btn.done{background:var(--brand-dark);color:#fff;border-color:var(--brand-dark)}
+  .copy-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+  /* FAQ */
+  .faq{display:grid;gap:.7rem;max-width:58em}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.1rem;font-size:.97rem;font-weight:700;
+    color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+  }
+  .faq-q:hover{background:var(--brand-light);color:var(--brand-dark)}
+  .faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+  .faq-q .sign{flex:0 0 auto;width:1.4rem;height:1.4rem;border-radius:50%;background:var(--brand-light);color:var(--brand-dark);display:grid;place-items:center;font-weight:800;transition:transform .25s,background .2s}
+  .faq-item.open .faq-q .sign{transform:rotate(45deg);background:var(--brand);color:#fff}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+  .faq-item.open .faq-a{max-height:320px}
+  .faq-a p{font-size:.9rem;padding-bottom:.9rem;margin:0}
+
+  /* news */
+  .news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+  .news-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;transition:transform .22s,box-shadow .22s}
+  .news-item:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .news-item time{font-size:.78rem;color:var(--brand);font-weight:800;letter-spacing:.5px}
+  .news-item h3{font-size:1rem;margin:.45rem 0 .5rem}
+  .news-item p{font-size:.88rem;margin:0}
+
+  /* footer */
+  footer.site{background:#0a3f37;color:#b9d8d1;padding:clamp(2rem,4vw,3rem) 0 1.4rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+  footer h4{color:#fff;font-size:.98rem;margin:0 0 .9rem}
+  footer p{color:#a8cbc4;font-size:.88rem}
+  footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.55rem}
+  footer a{color:#b9d8d1;font-size:.88rem}
+  footer a:hover{color:#ffcf9e}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+    display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fb6ae;
+  }
+  .top-btn{
+    position:fixed;right:1rem;bottom:1rem;width:46px;height:46px;border-radius:50%;border:0;
+    background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 22px rgba(10,79,68,.36);
+    opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+  }
+  .top-btn.show{opacity:1;pointer-events:auto}
+  .top-btn:hover{transform:translateY(-3px);background:var(--brand-dark)}
+  .top-btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+  /* toast */
+  .toast{
+    position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);background:var(--ink);color:#fff;
+    padding:.7rem 1.2rem;border-radius:11px;font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s;z-index:70;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* modal */
+  .modal{
+    position:fixed;inset:0;background:rgba(10,40,35,.55);display:none;place-items:center;padding:1rem;z-index:80;
+  }
+  .modal.show{display:grid}
+  .modal-box{
+    background:#fff;border-radius:18px;padding:1.6rem;width:min(480px,94vw);box-shadow:0 24px 60px rgba(0,0,0,.3);
+    position:relative;
+  }
+  .modal-box h3{margin-bottom:.5rem}
+  .modal-box p{font-size:.92rem}
+  .modal-close{
+    position:absolute;right:.8rem;top:.8rem;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);
+    background:#fff;color:var(--muted);cursor:pointer;font-size:1rem;font-family:inherit;
+  }
+  .modal-close:hover{background:var(--brand-light);color:var(--brand-dark)}
+  .modal-close:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+  /* responsive */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr}
+    .prog-grid,.news-grid,.grid-3{grid-template-columns:repeat(2,1fr)}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .dl{grid-template-columns:1fr}
+    .split{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .burger{display:flex}
+    nav.main{
+      position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+      padding:.6rem 4vw 1rem;box-shadow:0 14px 26px rgba(14,107,92,.12);display:none;
+    }
+    nav.main.open{display:block}
+    nav.main ul{flex-direction:column;gap:.15rem}
+    nav.main a{padding:.7rem .8rem;font-size:.98rem}
+    .prog-grid,.news-grid,.grid-3{grid-template-columns:1fr}
+    .search-box{margin-left:0;width:100%}
+    .search-box input{width:100%}
+    .stats{grid-template-columns:1fr 1fr}
+    .foot-grid{grid-template-columns:1fr}
+    .hero h1{font-size:1.55rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#" aria-label="大象tv网站官网 首页">
+      <span class="logo-mark" aria-hidden="true">象</span>
+      <span>大象tv网站官网<small>DAXIANG TV</small></span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainNav" aria-label="打开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">官网概览</a></li>
+        <li><a href="#programs">节目内容</a></li>
+        <li><a href="#experience">观看体验</a></li>
+        <li><a href="#download">客户端下载</a></li>
+        <li><a href="#news">平台动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">大象tv网站官网，一站了解 <em>视听节目</em> 与官方入口</h1>
+        <p class="lead">大象tv网站官网是聚合节目资讯、客户端指引与使用帮助的品牌窗口。从每日新闻、纪录片到文化访谈，我们以清晰的内容分类和流畅的播放体验，陪你在碎片时间里找到值得看的内容。</p>
+        <ul class="hero-badges">
+          <li>官方入口指引</li>
+          <li>多终端同步</li>
+          <li>节目单实时更新</li>
+          <li>高清流畅播放</li>
+        </ul>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#download">获取大象TV客户端</a>
+          <a class="btn btn-ghost" href="#programs">浏览节目内容</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=900&q=70" alt="大象tv网站官网首页展示的客厅大屏播放场景" loading="lazy" width="900" height="560">
+        <div class="cap">
+          <strong>今日推荐 ·《城市脉搏》</strong>
+          <span class="live-dot"><i></i>正在更新</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="ticker" role="status" aria-label="平台公告">
+    <div class="wrap ticker-inner">
+      <b>公告</b>
+      <span>大象tv网站官网节目单每日 06:00 更新，晚间黄金档内容 20:00 上线；客户端支持离线缓存与投屏功能。</span>
+    </div>
+  </div>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">官网概览</span>
+        <h2 id="aboutTitle">关于大象tv网站官网</h2>
+        <p>大象tv网站官网围绕“看得清、找得到、用得上”展开，把节目内容、观看方式与帮助信息放在同一处。无论你习惯在手机上看精选片段，还是在大屏上完整追一档栏目，官网都提供了清晰的入口与说明。</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>内容分类清晰</h3>
+          <p>新闻资讯、纪录片、文化访谈、生活服务四大板块相互独立，用户在官网即可快速判断节目取向，避免在庞杂的信息中反复跳转。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>多终端体验一致</h3>
+          <p>网页端、移动端与电视端共享同一套节目单与收藏逻辑，切换设备后能继续之前的观看进度，减少重复查找的麻烦。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>使用指引透明</h3>
+          <p>从注册登录到清晰度切换、缓存管理，大象tv网站官网对常见操作给出步骤说明，新用户不必依赖额外教程即可上手。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">04</div>
+          <h3>节目单实时同步</h3>
+          <p>节目单以小时为单位更新，临时调整会同步到页面提示，帮助用户合理安排观看时间，不错过关注的栏目。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">05</div>
+          <h3>播放稳定流畅</h3>
+          <p>自适应码率机制根据网络状况自动选择清晰度，在移动网络与家庭宽带环境下都能保持稳定播放，减少卡顿。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">06</div>
+          <h3>反馈渠道顺畅</h3>
+          <p>用户可在节目页或帮助中心提交观看建议与问题描述，运营团队会定期整理共性反馈，并在后续版本中优化体验。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="平台数据">
+    <div class="wrap">
+      <div class="stats">
+        <div><strong>12+</strong><span>自办栏目数量</span></div>
+        <div><strong>24h</strong><span>节目单更新周期</span></div>
+        <div><strong>4</strong><span>内容大类</span></div>
+        <div><strong>3端</strong><span>同步观看终端</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="programs" aria-labelledby="programsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">节目内容</span>
+        <h2 id="programsTitle">大象TV热门节目一览</h2>
+        <p>以下栏目是大象tv网站官网近期关注度较高的内容，可按分类筛选或直接搜索关键词，找到你感兴趣的节目。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="节目分类筛选">
+          <button class="chip active" data-cat="all" type="button">全部</button>
+          <button class="chip" data-cat="news" type="button">新闻资讯</button>
+          <button class="chip" data-cat="doc" type="button">纪录片</button>
+          <button class="chip" data-cat="culture" type="button">文化访谈</button>
+          <button class="chip" data-cat="life" type="button">生活服务</button>
+        </div>
+        <div class="search-box">
+          <label class="skip" for="progSearch">搜索节目</label>
+          <input id="progSearch" type="search" placeholder="搜索节目名称或主题" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="prog-grid" id="progGrid">
+        <article class="prog" data-cat="news" data-keywords="城市脉搏 新闻 通勤 城市">
+          <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=70" alt="新闻资讯栏目城市脉搏演播室录制画面" loading="lazy" width="800" height="500">
+          <div class="prog-body">
+            <span class="prog-tag">新闻资讯</span>
+            <h3>城市脉搏</h3>
+            <p>聚焦城市交通、社区治理与便民政策，用十分钟讲清当天的民生重点。</p>
+            <div class="prog-meta">
+              <span>每日 07:30 更新</span>
+              <button class="like-btn" type="button" data-likes="1284" aria-pressed="false">♥ <span>1284</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prog" data-cat="doc" data-keywords="山河纪事 纪录片 自然 地理">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="纪录片山河纪事拍摄的山峦云海自然景观" loading="lazy" width="800" height="500">
+          <div class="prog-body">
+            <span class="prog-tag">纪录片</span>
+            <h3>山河纪事</h3>
+            <p>以四季为线索记录山川与河流的变迁，画面细腻，适合全家一起观看。</p>
+            <div class="prog-meta">
+              <span>每周五 20:00 更新</span>
+              <button class="like-btn" type="button" data-likes="963" aria-pressed="false">♥ <span>963</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prog" data-cat="culture" data-keywords="对话书房 文化 访谈 阅读">
+          <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=800&q=70" alt="文化访谈栏目对话书房的书架与阅读场景" loading="lazy" width="800" height="500">
+          <div class="prog-body">
+            <span class="prog-tag">文化访谈</span>
+            <h3>对话书房</h3>
+            <p>邀请作者与编辑聊聊读书方法，把一本书的价值讲得具体可感。</p>
+            <div class="prog-meta">
+              <span>每周三 21:00 更新</span>
+              <button class="like-btn" type="button" data-likes="742" aria-pressed="false">♥ <span>742</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prog" data-cat="life" data-keywords="家的味道 生活 美食 服务">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="生活服务栏目家的味道展示的家庭家常菜" loading="lazy" width="800" height="500">
+          <div class="prog-body">
+            <span class="prog-tag">生活服务</span>
+            <h3>家的味道</h3>
+            <p>走进普通厨房，学几道省时省力的家常菜，兼顾营养与操作难度。</p>
+            <div class="prog-meta">
+              <span>每周二、六 18:00 更新</span>
+              <button class="like-btn" type="button" data-likes="1587" aria-pressed="false">♥ <span>1587</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prog" data-cat="news" data-keywords="财经晚间 新闻 财经 解读">
+          <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=800&q=70" alt="财经晚间栏目演播室数据图表与分析画面" loading="lazy" width="800" height="500">
+          <div class="prog-body">
+            <span class="prog-tag">新闻资讯</span>
+            <h3>财经晚间</h3>
+            <p>梳理当日市场要点与消费趋势，用通俗语言解释数据背后的变化。</p>
+            <div class="prog-meta">
+              <span>工作日 22:00 更新</span>
+              <button class="like-btn" type="button" data-likes="658" aria-pressed="false">♥ <span>658</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prog" data-cat="doc" data-keywords="手艺新生 纪录片 非遗 匠人">
+          <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=800&q=70" alt="纪录片手艺新生中匠人在工作台前制作手工艺品的场景" loading="lazy" width="800" height="500">
+          <div class="prog-body">
+            <span class="prog-tag">纪录片</span>
+            <h3>手艺新生</h3>
+            <p>记录传统手工艺与当代设计的融合，呈现年轻匠人的坚持与选择。</p>
+            <div class="prog-meta">
+              <span>每周日 19:30 更新</span>
+              <button class="like-btn" type="button" data-likes="887" aria-pressed="false">♥ <span>887</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有找到匹配的节目，试试换个关键词，或点击“全部”查看所有栏目。</p>
+    </div>
+  </section>
+
+  <section id="experience" aria-labelledby="expTitle">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=70" alt="大象tv网站官网在移动设备上观看节目的使用场景" loading="lazy" width="900" height="675">
+        <figcaption>移动端观看界面示意：播放、节目单与收藏集中在同一页面。</figcaption>
+      </figure>
+      <div>
+        <span class="eyebrow">观看体验</span>
+        <h2 id="expTitle">为什么选择大象tv网站官网观看</h2>
+        <p>好的观看体验不只是画质清晰，更在于打开就能找到想看的内容。大象tv网站官网在页面结构上做了减法，把最重要的信息放在首屏，让每一步操作都更直接。</p>
+        <ul class="checklist">
+          <li>首屏直达推荐内容，减少层层点击</li>
+          <li>清晰度手动与自动双模式，弱网环境更从容</li>
+          <li>收藏与历史记录跨终端同步，随时续看</li>
+          <li>投屏与离线缓存，通勤与居家场景都适用</li>
+          <li>字幕与倍速设置记忆，不必重复调整</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="download" aria-labelledby="dlTitle">
+    <div class="wrap">
+      <div class="dl">
+        <div>
+          <span class="eyebrow">客户端下载</span>
+          <h2 id="dlTitle">下载大象TV客户端</h2>
+          <p>客户端专为长时间观看场景优化，支持后台音频播放、定时关闭与清晰度锁定。大象tv网站官网提供各平台的版本说明与安装建议，安装后可与网页端登录同一账号。</p>
+          <ul>
+            <li><b>安装建议</b>：选择官方渠道获取安装包，安装后核对版本号与更新说明。</li>
+            <li><b>系统要求</b>：适用于主流安卓、iOS 与智能电视系统，建议保留 2GB 以上存储空间。</li>
+            <li><b>账号同步</b>：登录同一账号后，收藏与观看进度自动与网页端保持一致。</li>
+          </ul>
+        </div>
+        <div class="dl-actions">
+          <button class="copy-btn" id="copyDl" type="button">复制下载页链接</button>
+          <button class="copy-btn" id="saveBtn" type="button" aria-pressed="false">☆ 收藏本页</button>
+          <button class="copy-btn" id="reportBtn" type="button">提交使用反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">平台动态</span>
+        <h2 id="newsTitle">大象tv网站官网近期资讯</h2>
+        <p>栏目更新、功能优化与活动信息，都在这里汇总，方便你第一时间掌握平台变化。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <time datetime="2026-12-01">2026-12-01</time>
+          <h3>《山河纪事》第四季上线</h3>
+          <p>新一季以冬季地貌为主题，新增航拍与微距视角，画面信息更丰富，已在大象TV节目单中排播。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-24">2026-11-24</time>
+          <h3>播放器清晰度策略优化</h3>
+          <p>针对移动网络波动场景调整了码率切换阈值，弱网下起播时间缩短，缓冲次数明显下降。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-15">2026-11-15</time>
+          <h3>收藏与历史记录同步升级</h3>
+          <p>收藏列表支持按内容类型分组，历史记录可按时间段回溯，跨终端一致性问题同步修复。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-06">2026-11-06</time>
+          <h3>《对话书房》冬季特别企划</h3>
+          <p>邀请多位编辑围绕年度阅读话题展开对谈，每期附延伸书单，方便观众按需查找。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-28">2026-10-28</time>
+          <h3>电视端界面布局调整</h3>
+          <p>优化遥控器焦点路径，减少返回层级，大屏场景下的浏览与切换更顺手。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-19">2026-10-19</time>
+          <h3>帮助中心新增常见问题合集</h3>
+          <p>整合登录、缓存、投屏三类高频问题的处理步骤，并补充了图示说明，降低排查难度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于大象tv网站官网的常见疑问</h2>
+        <p>整理用户咨询较多的几个问题，点击标题即可展开查看详细说明。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">大象tv网站官网的入口在哪里获取？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议通过官方公告或本页提供的入口进入，避免使用来源不明的第三方链接。若遇到页面异常，可先检查网络环境与浏览器版本，再尝试重新访问。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">网页端和客户端的内容是否一致？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>节目单与栏目内容保持同步，客户端额外提供离线缓存与后台播放等能力。登录同一账号后，收藏与观看进度会在网页端和客户端之间自动对应。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">播放卡顿应该如何调整设置？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可先切换到清晰度更低的档位，或暂停自动清晰度功能后手动选择。若仍不理想，检查是否有多台设备同时占用带宽，并适当延长缓冲等待时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何管理已经缓存的内容？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在客户端的缓存管理页面可以按栏目查看已下载内容，支持单条删除与批量清理。建议在存储空间紧张时优先清理已看完的节目。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">提交反馈后多久会有回应？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>反馈会按类型分类处理，共性问题通常在版本更新中一并优化。涉及账号与播放异常的问题，建议在反馈时附上设备型号与问题出现的时间，便于定位。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>大象tv网站官网</h4>
+        <p>专注节目内容整理与观看体验优化，提供官方入口指引、客户端下载说明与使用帮助，让每一次打开都更省心。</p>
+      </div>
+      <div>
+        <h4>快捷导航</h4>
+        <ul>
+          <li><a href="#about">官网概览</a></li>
+          <li><a href="#programs">节目内容</a></li>
+          <li><a href="#experience">观看体验</a></li>
+          <li><a href="#download">客户端下载</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容板块</h4>
+        <ul>
+          <li><a href="#programs">新闻资讯</a></li>
+          <li><a href="#programs">纪录片</a></li>
+          <li><a href="#programs">文化访谈</a></li>
+          <li><a href="#programs">生活服务</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与反馈</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">平台动态</a></li>
+          <li><a href="#download">下载指引</a></li>
+          <li><a href="#" id="footFeedback">意见反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 大象tv网站官网 · 内容与功能说明以页面实际呈现为准</span>
+      <span>关键词：大象tv网站官网 · 大象TV官网 · 大象TV客户端</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提交使用反馈</h3>
+    <p id="modalText">你可以在反馈中描述遇到的问题或希望增加的功能。我们会整理共性建议，在后续版本中持续优化观看体验。</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainNav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks=Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  function highlight(){
+    var pos=window.scrollY+120, current=sections[0];
+    sections.forEach(function(s){ if(s.offsetTop<=pos) current=s; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href')==='#'+(current?current.id:''));
+    });
+  }
+  window.addEventListener('scroll',highlight,{passive:true});
+  highlight();
+
+  /* 回到顶部 */
+  var topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',function(){
+    topBtn.classList.toggle('show',window.scrollY>500);
+  },{passive:true});
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 节目筛选 + 搜索 */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput=document.getElementById('progSearch');
+  var progs=Array.prototype.slice.call(document.querySelectorAll('.prog'));
+  var emptyNote=document.getElementById('emptyNote');
+  var activeCat='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    progs.forEach(function(p){
+      var catOk=(activeCat==='all'||p.dataset.cat===activeCat);
+      var text=(p.dataset.keywords+' '+p.textContent).toLowerCase();
+      var kwOk=(!kw||text.indexOf(kw)>-1);
+      var show=catOk&&kwOk;
+      p.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display=visible?'none':'block';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      activeCat=c.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.dataset.likes,10);
+      var num=btn.querySelector('span');
+      var on=btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      num.textContent=on?base+1:base;
+      if(on) showToast('已喜欢这个节目');
+    });
+  });
+
+  /* 收藏本页 */
+  var saveBtn=document.getElementById('saveBtn');
+  saveBtn.addEventListener('click',function(){
+    var on=saveBtn.getAttribute('aria-pressed')==='true';
+    saveBtn.setAttribute('aria-pressed',on?'false':'true');
+    saveBtn.textContent=on?'☆ 收藏本页':'★ 已收藏';
+    saveBtn.classList.toggle('done',!on);
+    showToast(on?'已取消收藏':'已收藏本页');
+  });
+
+  /* 复制下载页链接 */
+  var copyBtn=document.getElementById('copyDl');
+  copyBtn.addEventListener('click',function(){
+    var link=window.location.href;
+    function done(){
+      copyBtn.classList.add('done');
+      copyBtn.textContent='✓ 链接已复制';
+      showToast('下载页链接已复制');
+      setTimeout(function(){
+        copyBtn.classList.remove('done');
+        copyBtn.textContent='复制下载页链接';
+      },2200);
+    }
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(done,function(){ fallback(); });
+    }else{ fallback(); }
+    function fallback(){
+      var ta=document.createElement('textarea');
+      ta.value=link;ta.style.position='fixed';ta.style.opacity='0';
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');}catch(e){}
+      document.body.removeChild(ta);
+      done();
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 反馈弹窗 */
+  var modal=document.getElementById('modal');
+  var modalClose=document.getElementById('modalClose');
+  function openModal(title,text){
+    document.getElementById('modalTitle').textContent=title;
+    document.getElementById('modalText').textContent=text;
+    modal.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){modal.classList.remove('show');}
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    openModal('提交使用反馈','你可以在反馈中描述遇到的问题或希望增加的功能。我们会整理共性建议，在后续版本中持续优化观看体验。');
+  });
+  document.getElementById('footFeedback').addEventListener('click',function(e){
+    e.preventDefault();
+    openModal('提交使用反馈','你可以在反馈中描述遇到的问题或希望增加的功能。我们会整理共性建议，在后续版本中持续优化观看体验。');
+  });
+  modalClose.addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){ if(e.target===modal) closeModal(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') closeModal(); });
+})();
+</script>
+</body>
+  </html>
